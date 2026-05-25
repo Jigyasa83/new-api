@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bajaj Finserv Health | Qualifier 1 | PYTHON
 
 ## Candidate Details
@@ -71,3 +72,6 @@ POST <webhook>
   Body: { "finalQuery": "<SQL>" }
   → Response: { "success": true, "message": "Webhook processed successfully" }
 ```
+=======
+# new-api
+>>>>>>> 9726af44fd0d213d6c0fa55a9eb014c40cf7444c
